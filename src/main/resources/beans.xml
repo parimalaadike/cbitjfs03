@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+  <bean id="msg" class="com.cbit.springcore_app1.PrintMessage"></bean>   
+  
+  <bean id="emp" class="com.cbit.springcore_app1.Employee" >
+  <property name="id" value="12345"></property>
+  <property name="name" value="raja"></property>
+  <property name="salary" value="50000"></property>
+  <property name="nickName">
+   <list>
+   <value>Chinnu</value>
+   <value>lukky</value>
+   <value>dinku</value>
+   </list>
+   </property>
+   <property name="address" ref="addrs"></property>
+  </bean> 
+   
+  <bean id="addrs" class="com.cbit.springcore_app1.Address">
+  <property name="doorNo" value="78-9/98"></property>
+  <property name="city" value="Chennai"></property>
+  <property name="state" value="Tamilnadu"></property>
+  </bean>
+</beans>
+
